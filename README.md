@@ -1,6 +1,77 @@
 # basile
 شفرة البصيلة
-.
+
+
+.# شفرة البصيلة | The Follicle Code
+**بروتوكول التدوير الزمني للتغذية والتطبيق الموضعي لدعم إعادة إنبات الشعر وصبغته الطبيعية**  
+*A Progressive Multi-Day Temporal Rotation Protocol (Nutritional & Topical) for Hair Follicle Regrowth and Natural Pigmentation Support*
+
+**الباحث / Researcher:** جبر الشرفي (Jabr Al-Sharafi)  
+**تاريخ التوثيق / Date:** ديسمبر 2026 (December 2026)  
+**الحالة / Status:** مسودة فرضية علمية وملخص تجريبي ذاتي (Preliminary Hypothesis & Self-Experimentation Summary)
+
+---
+
+## 1. الملخص التنفيذي | Executive Summary
+
+### العربية
+تستعرض هذه الوثيقة فرضية وبروتوكول **«شفرة البصيلة»**، وهو نظام تجريبي يجمع بين **التدوير الزمني متعدد الأيام للمكونات الغذائية الموزونة بالغرام** و**التطبيق الموضعي المستهدف لفروة الرأس**، بهدف دعم إعادة إنبات الشعر واستعادة صبغته السوداء الطبيعية. تم توثيق ملاحظات أولية بعد تجربة ذاتية استمرت **10 أشهر** (أظهرت نمو شعر بطول يتراوح بين **2 سم إلى 4 سم** في مناطق متفرقة من الفروة). وتهدف هذه الوثيقة إلى تقديم إطار علمي منظم لتقييم الفرضية واختبارها مخبرياً وسريرياً لدى الجهات البحثية المختصة (مثل معهد باك لأبحاث الشيخوخة والمركز الوطني للصحة التكميلية والتكاملية NCCIH).
+
+### English
+This document presents **“The Follicle Code”**, an experimental protocol combining **gram-measured, multi-day temporal nutritional rotation** with **targeted topical scalp applications** aimed at supporting hair follicle regrowth and natural black hair pigmentation. Preliminary observational notes follow a **10-month self-experimentation trial** reporting visible hair regrowth measuring **2 cm to 4 cm** across the scalp. This framework is structured to facilitate formal biochemical and clinical validation by research institutions (such as the Buck Institute for Research on Aging and the National Center for Complementary and Integrative Health - NCCIH).
+
+---
+
+## 2. الإطار النظري والآليات البيوكيميائية | Theoretical & Biochemical Framework
+
+يرتكز البروتوكول على استهداف المسارات الحيوية التالية داخل بصيلة الشعر:
+* **الإجهاد التأكسدي والصبغة (Oxidative Stress & Pigmentation):** دعم نشاط إنزيمي **الكاتالاز (Catalase)** و**التيروزيناز (Tyrosinase)** لتقليل تراكم **بيروكسيد الهيدروجين (Hydrogen Peroxide)** وتحفيز تحويل الحمض الأميني **إل-تايروسين (L-Tyrosine)** إلى صبغة الميلانين.
+* **الطاقة الخلوية (Cellular Energy):** دعم إنتاج **ATP** في الميتوكوندريا داخل خلايا البصيلة النشطة.
+* **التنظيم الهرموني والأيضي (Hormonal & Metabolic Regulation):** موازنة استجابة الكورتيزول ودعم كفاءة هرمونات الغدة الدرقية (**T3** و **T4**).
+* **العناصر الدقيقة الأساسية (Key Micronutrients):** توفير النحاس (Copper)، الزنك (Zinc)، الحديد (Iron)، فيتامين B12، وحمض الفوليك (Folate) عبر فترات تدوير زمنية محسوبة.
+
+---
+
+## 3. هيكل البروتوكول (التدوير الزمني والأوزان) | Protocol Structure
+
+### أ. جدول المكونات والأوزان | Ingredient Weight & Rotation Matrix
+
+| الفئة / Category | الوصف / Description | الوزن بالغرام / Weight (g) | نمط التدوير الزمني / Rotation Interval |
+| :--- | :--- | :--- | :--- |
+| **مكونات متشابهة المصدر** *(Similar-source ingredients)* | 5 مكونات متآزرة | 150 g | تدوير زمني تدريجي (4، 6، 8 أيام) |
+| **مكوّن موازن** *(Balancing ingredient)* | مكوّن واحد لموازنة المجموعة السابقة | 500 g | تدوير زمني متزامن |
+| **مكوّن منفرد** *(Standalone ingredient)* | يُستهلك بشكل مستقل | 400 g | كل 4 إلى 7 أيام |
+| **فاكهة محددة (أ)** *(Specific Fruit A)* | *[أدخل اسم الفاكهة هنا / Insert name]* | 100 g | حسب الجدول الزمني للوجبات |
+| **فاكهة محددة (ب)** *(Specific Fruit B)* | *[أدخل اسم الفاكهة هنا / Insert name]* | 600 g | حسب الجدول الزمني للوجبات |
+| **التطبيق الموضعي** *(Topical Application)* | مستخلصات/محاليل مخصصة لفروة الرأس | *[يُحدد لاحقاً / TBD]* | تطبيق موضعي مجدول |
+
+### ب. القواعد الزمنية والغذائية المصاحبة | Accompanying Timing & Dietary Rules
+* **التدوير التدريجي (Progressive Rotation):** دورات زمنية متعاقبة عبر فواصل **4 و 6 و 8 أيام** لتقليل التكيّف الخلوي وتحسين الامتصاص.
+* **التباعد بين الوجبات (Meal Spacing):** فاصل زمني يتراوح بين **2 إلى 6 ساعات**، مع الالتزام بالأكل عند الجوع الفعلي فقط وتطبيق الصيام المتقطع.
+* **النمط الغذائي:** نظام قليل الدهون غني بالخضروات والفواكه الكاملة والنشويات المعتدلة، مع تجنب السكر الأبيض، المكرونة، النودلز الفورية، الشاي، والأطعمة المقلية بالزيت.
+
+---
+
+## 4. الملاحظات الأولية (نتائج التجربة الذاتية) | Preliminary Observations
+
+* **مدة التجربة (Duration):** 10 أشهر (انتهت في ديسمبر 2026).
+* **النتائج الملاحظة (Observed Outcome):** تسجيل نمو شعر جديد بأطوال تتراوح بين **2 سم و 4 سم** في مناطق متفرقة من فروة الرأس.
+* **ملاحظة منهجية (Methodological Note):** تُعد هذه البيانات ملاحظات فردية غير مضبوطة مخبرياً، وتحتاج إلى دراسة سريرية محكّمة لإثبات العلاقة السببية بدقة.
+
+---
+
+## 5. مقترح التحقق المخبري والسريري | Proposed Validation Framework
+
+1. **التحليل الكيميائي الحيوي (Biochemical Assay):** قياس تركيز العناصر الدقيقة (Cu, Zn, Fe, B12, Folate) ومضادات الأكسدة في مكونات البروتوكول.
+2. **الاختبار الخلوي (In-Vitro Testing):** تقييم تأثير المستخلصات على خلايا الحليمة الجلدية (Dermal Papilla Cells) ونشاط إنزيم التيروزيناز.
+3. **التجربة السريرية الأولية (Pilot Clinical Study):** تصميم دراسة مضبوطة بمجموعة مقارنة لتوثيق كثافة الشعر، طوله، وتغيرات الصبغة باستخدام التصوير المجهري (Trichoscopy).
+
+---
+
+## 6. إخلاء مسؤولية علمية | Scientific Disclaimer
+**العربية:** هذا المستند يمثل توثيقاً لفرضية بحثية وتجربة شخصية ذاتية، ولا يُعد وصفة طبية أو نصيحة علاجية. أي تطبيق عملي أو اختبار يجب أن يتم تحت إشراف طبي وبحثي مختص.  
+**English:** This document represents a research hypothesis and personal self-experimentation log. It does not constitute medical advice or a clinical prescription. Any testing or application should be conducted under qualified medical and scientific supervision.
+
 ‏Subject: Research Proposal & Preliminary Observation Summary: "The Follicle Code" – A Temporal Nutritional & Topical Protocol for Hair Follicle Pigmentation and Regrowth
 ‏Dear [Dr. Name / Research Team / Director of Research],
 ‏I am writing to formally introduce a structured research hypothesis and the summary of a preliminary 10-month observational study titled "The Follicle Code" (شفرة البصيلة). I am reaching out to [Institution Name, e.g., the Buck Institute for Research on Aging] to explore potential avenues for formal laboratory validation, biochemical analysis, or clinical collaboration.
